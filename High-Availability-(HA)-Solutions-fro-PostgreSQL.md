@@ -16,3 +16,4 @@ However, if we have the backups and the logs archived in a contingency server, w
 
 If the logs are sent and applied every 1 minute, the contingency base would be in a continuous recovery, and would have an outdated state to the production of at most 1 minute.
 
+https://severalnines.com/database-blog/top-pg-clustering-high-availability-ha-solutions-postgresql
